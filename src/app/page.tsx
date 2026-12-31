@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 type MortalityRecord = { id: number; count: number; note: string; date: string };
 type FeedRecord = { id: number; type: string; kg: number; note: string; date: string };
